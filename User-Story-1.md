@@ -132,10 +132,14 @@ Backend (server-side): PHP xử lý dữ liệu, truy vấn database, gửi ph�
 
 ### Kết nối với cơ sở dữ liệu
 PHP thường được sử dụng để giao tiếp với CSDL như MySQL:
+
 $conn = mysqli_connect("localhost", "root", "", "my_database");
+
 if (!$conn) {
+
     die("Connection failed: " . mysqli_connect_error());
 }
+
 
 ### Tạo website động
 Hiển thị nội dung theo người dùng (ví dụ: trang cá nhân).
