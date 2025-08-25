@@ -1,6 +1,6 @@
 # PHP Programing
 ## 1.1 Giới thiệu PHP
-### > PHP là gì?
+### PHP là gì?
 
 PHP (viết tắt của "PHP: Hypertext Preprocessor") là một ngôn ngữ lập trình kịch bản mã nguồn mở, chạy ở phía máy chủ (server-side), được thiết kế chủ yếu để phát triển các ứng dụng web động.
 
