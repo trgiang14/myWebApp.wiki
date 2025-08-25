@@ -146,6 +146,18 @@ Hiển thị nội dung theo người dùng (ví dụ: trang cá nhân).
 
 Xử lý biểu mẫu liên hệ, đăng nhập, giỏ hàng...
 
+Điều khiển nội dung động (dynamic content) từ cơ sở dữ liệu về View hoặc từ View về Model(cơ sở dữ liệu)
+
+Xử lý các nghiệp vụ phát triển phần mềm:
+
+> Ví dụ:
+
+>    Xác thực, định danh về phân quyền người dùng (login, register).
+
+>    CRUD
+
+>    Phân tích xử lý nghiệp vụ doanh nghiệp (business logic)
+
 Gửi/nhận dữ liệu thông qua API.
 
 PHP và MVC Frameworks
@@ -153,6 +165,9 @@ PHP và MVC Frameworks
 PHP hỗ trợ các mô hình tổ chức mã hiện đại như MVC (Model-View-Controller).
 
 ### Một số framework nổi bật:
+
 Laravel – mạnh mẽ, dễ mở rộng.
+
 CodeIgniter – nhẹ, dễ học.
+
 Symfony – linh hoạt và chuyên nghiệp.
