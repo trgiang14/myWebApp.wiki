@@ -53,17 +53,26 @@ if ($age >= 18) {
 }
 
 ### Switch-case
-$day = "Monday";
+`$day = "Monday";
 switch ($day) {
+
     case "Monday":
+
         echo "Start of the week";
+
         break;
+
     case "Friday":
+
         echo "Almost weekend!";
+
         break;
+
     default:
+
         echo "Another day";
-}
+
+}`
 
 ### Vòng lặp
 For loop
