@@ -2,33 +2,23 @@
 
 ## User Story: Route
 
+### Khái niệm:
 
-### Title:
+Route(tuyến đường) là cơ chế xác định đường đi của một request từ trình duyệt đến phần xử lý trong ứng dụng. Khu người dùng gõ một URL(ví dụ: http://example.com/home), Laravel sẽ dựa vào Route để quyết định nên trả về nội dung gì.
 
-Hiểu và sử dụng Route trong Laravel để định tuyến yêu cầu HTTP đến controller hoặc callback phù hợp
+Chức năng chính:
 
-### Mô tả:
-
-Là một lập trình viên sử dụng Laravel, tôi muốn hiểu cách Route hoạt động để có thể định tuyến các yêu cầu HTTP (GET, POST, PUT, DELETE) đến controller hoặc function phù hợp, nhằm xây dựng ứng dụng web hoạt động hiệu quả và có cấu trúc rõ ràng.
-
-### Acceptance Criteria:
-
-* Có thể tạo Route nhận yêu cầu HTTP và trả về kết quả phù hợp.
-* Route có thể trả về view, dữ liệu hoặc gọi controller.
-* Biết cách đặt tên Route để dễ dàng sử dụng trong code.
-* Hiểu các phương thức HTTP khác nhau và sử dụng đúng ngữ cảnh.
+* Mapping (ánh xạ) giữa URL và logic xử lý (Closure, Controller, View).
+* Giúp tổ chức code gọn gàng, dễ bảo trì.
+* Hỗ trợ nhiều phương thức HTTP: GET, POST, PUT, DELETE,…
 
 ---
-
-## Route trong Laravel là gì?
-
-* **Route** trong Laravel dùng để định tuyến URL (đường dẫn web) đến các logic xử lý (controller hoặc closure function).
-* Laravel cung cấp một hệ thống định tuyến rất mạnh mẽ và linh hoạt để xử lý các request HTTP.
-* Routes được khai báo trong file `routes/web.php` (cho web) hoặc `routes/api.php` (cho API).
-
----
-
 ## Code bài tập giữa kỳ
+Route trong ứng dụng Web
+* Thiết lập đường dẫn để bộ điều khiển (Controller) đưa dữ liệu (Model) ra bộ hiển thị (View)
+* Thiết lập đường dẫn để yêu cầu từ bộ hiển thị View (với tương tác người dùng) để thực hiện các yêu cầu gửi tới bộ điều khiển, nhận và gửi các dữ liệu và hoặc thực hiện các logic của doanh nghiệp.
+
+
 
 ```php
 // routes/web.php
