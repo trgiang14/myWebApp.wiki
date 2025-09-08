@@ -21,7 +21,17 @@
 ---
 
 ## Code Controller trong Laravel 
-Xây dựng ứng dụng quản lý bài viết (posts), Controller xử lý các hành động như danh sách bài viết, tạo mới, lưu bài viết.
+Các bước sử dụng:
+Các bước sử dụng Controller:
+
+* Tạo Controller: Sử dụng lệnh Artisan.
+
+php artisan make:controller PostController
+
+
+* Controller là một Class.
+* Phương thức hoạt động trong Controller để miêu tả, xử lý các vận hành và logic đưa ra.
+* Xây dựng ứng dụng quản lý bài viết (posts), Controller xử lý các hành động như danh sách bài viết, tạo mới, lưu bài viết.
 
 ```php
 // app/Http/Controllers/PostController.php
